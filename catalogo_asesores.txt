@@ -1,0 +1,16 @@
+ID_Asesor	Nombre_Asesor	Zona_Comercial	Estatus
+0001	Carlos Mendoza	Norte	ACTIVO
+0002	Laura Jimenez	Centro	ACTIVO
+0003	Roberto Silva	Sur	ACTIVO
+0004	Ana Torres	Bajio	ACTIVO
+0005	Miguel Angel Ruiz	Norte	ACTIVO
+0006	Fernanda Castro	Centro	ACTIVO
+0007	Jorge Morales	Sur	ACTIVO
+0008	Patricia Vargas	Bajio	ACTIVO
+0009	Luis Fernando Ortiz	Norte	ACTIVO
+0010	Sofia Herrera	Centro	ACTIVO
+0011	Diego Ramirez	Sur	ACTIVO
+0012	Valeria Navarro	Bajio	ACTIVO
+0013	Andres Delgado	Norte	BAJA
+0014	Gabriela Rios	Centro	ACTIVO
+0015	Hector Aguilar	Sur	ACTIVO

@@ -1,0 +1,13 @@
+Zona_Comercial	Linea_Negocio	Meta_Mensual_MXN
+Norte	Hipotecario	9000000.00
+Norte	PyME	4500000.00
+Norte	Inversiones	3000000.00
+Centro	Hipotecario	11000000.00
+Centro	PyME	5500000.00
+Centro	Inversiones	4000000.00
+Sur	Hipotecario	9500000.00
+Sur	PyME	4800000.00
+Sur	Inversiones	3200000.00
+Bajio	Hipotecario	8500000.00
+Bajio	PyME	4200000.00
+Bajio	Inversiones	2800000.00
